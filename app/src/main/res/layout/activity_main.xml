@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:padding="50dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Spinner
+        android:id="@+id/Spinner"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="8dp"/>
+
+    <EditText
+        android:id="@+id/editTextIdade"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:maxLength="2"
+        android:digits="0123456789"
+        android:padding="8dp"
+        android:hint="Digite sua idade"
+        android:inputType="number"/>
+
+    <Button
+        android:id="@+id/buttonCalcular"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Calcular"
+        android:padding="8dp"
+        android:fontFamily="@font/recoleta"
+        android:textSize="20sp"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/blue"
+        app:icon="@drawable/outline_access_time_24"
+        app:iconGravity="end"
+        app:iconSize="28dp"/>
+
+    <TextView
+        android:id="@+id/textviewResultado"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:gravity="center_horizontal"
+        android:fontFamily="@font/vogue"
+        android:textColor="@color/white"
+        tools:text="Resultado"
+        android:textSize="25sp"
+        android:background="#CF30A3FF"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Erick Miguel Barbosa dos Santos "
+        android:gravity="center_horizontal"
+        android:textSize="20sp"
+        android:fontFamily="@font/recoleta"/>
+
+</LinearLayout>
